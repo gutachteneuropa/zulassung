@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KFZ-Gutachten Europa – Zulassungsdienst (Online-Zulassung)</title>
+  <meta name="description" content="Zulassungsdienst: Anmeldung, Ummeldung, Abmeldung & Kurzzeitkennzeichen. Jetzt einfach Online-Zulassung beauftragen – mit optionaler Eingabe der Sicherheitscodes." />
+  <meta name="format-detection" content="telephone=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#28B5E6; --brand-dark:#0F7FA8;
+      --bg:#0b0b0b; --card:#111418; --ink:#f5f8ff; --muted:#a4b1c0;
+      --border:rgba(255,255,255,.1); --radius:16px; --shadow:0 10px 30px rgba(0,0,0,.28);
+      --grid:1120px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:
+      radial-gradient(900px 260px at 10% -5%, rgba(40,181,230,.16), transparent 60%),
+      radial-gradient(900px 260px at 90% 105%, rgba(40,181,230,.08), transparent 60%),
+      var(--bg);
+      color:var(--ink);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; line-height:1.65}
+    .wrap{max-width:var(--grid); margin:0 auto; padding:0 20px}
+    header{position:sticky;top:0;backdrop-filter:saturate(150%) blur(8px); background:rgba(0,0,0,.55); border-bottom:1px solid var(--border); z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo img{height:48px;width:auto;display:block}
+    .cta a{margin-left:10px;text-decoration:none;color:#fff;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.18)}
+    .cta a.primary{background:var(--brand);border:none;font-weight:700}
+    .cta a.primary:hover{background:var(--brand-dark)}
+    .hero{padding:56px 0 24px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.00)), var(--card);
+          border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:24px}
+    h1,h2,h3,label legend{font-family:Montserrat,Inter,system-ui,sans-serif}
+    h1{font-size: clamp(28px, 4.2vw, 44px); line-height:1.12; margin:0 0 12px}
+    h2{font-size: clamp(22px, 3.2vw, 32px); margin:0 0 12px}
+    .sub{color:var(--muted);margin-bottom:18px}
+    section{padding:30px 0}
+    form{display:grid;gap:16px}
+    fieldset{border:1px solid var(--border); border-radius:12px; padding:16px}
+    legend{font-weight:800}
+    .grid{display:grid;gap:12px}
+    .cols-2{grid-template-columns:repeat(2,1fr)}
+    .cols-3{grid-template-columns:repeat(3,1fr)}
+    label{display:block}
+    input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e1420;color:#fff}
+    .hint{font-size:12px;color:var(--muted)}
+    .btn{display:inline-block;padding:14px 18px;border-radius:12px;text-decoration:none;color:#0b0e14;font-weight:800;background:var(--brand);font-family:Montserrat,sans-serif;border:0}
+    .btn:hover{background:var(--brand-dark); cursor:pointer}
+    .legal{font-size:12px;color:var(--muted)}
+    footer{border-top:1px solid var(--border);padding:24px 0;color:#c9d4e5}
+    @media (max-width:900px){
+      .cols-2,.cols-3{grid-template-columns:1fr}
+      .logo img{height:40px}
+    }
+    .badge{display:inline-block;background:rgba(40,181,230,.14);border:1px solid rgba(40,181,230,.36);color:#bfefff;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:10px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">
+        <img src="logo.png" alt="KFZ-Gutachten Europa Logo" />
+      </div>
+      <div class="cta">
+        <a href="tel:+491734736690">Anrufen</a>
+        <a class="primary" href="https://wa.me/491734736690?text=Zulassungsdienst%3A%20Ich%20habe%20eine%20Frage.">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="card">
+          <span class="badge">Zulassungsdienst</span>
+          <h1>Online-Zulassung & Vor-Ort-Service – schnell und einfach</h1>
+          <p class="sub">Tragen Sie die Grunddaten ein. Für die <strong>Online‑Zulassung</strong> können Sie unten optional die Sicherheitscodes angeben (Kennzeichen vorn/hinten, ZB I & ZB II). Dokumente prüfen wir anschließend offline.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="formular">
+      <div class="wrap">
+        <h2>Auftrag starten</h2>
+        <form action="https://formsubmit.co/sahin@kfzgutachteneuropa.de" method="POST">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_subject" value="Zulassungsdienst – neue Anfrage (inkl. Online-Zulassung)">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none">
+
+          <fieldset>
+            <legend>Auftrag</legend>
+            <div class="grid cols-3">
+              <label>Art des Auftrags<select name="auftrag" required>
+                <option value="" selected disabled>Bitte wählen</option>
+                <option>Anmeldung (neu)</option>
+                <option>Ummeldung (Halterwechsel)</option>
+                <option>Umschreibung (Kreiswechsel)</option>
+                <option>Abmeldung</option>
+                <option>Kurzzeitkennzeichen</option>
+                <option>Ausfuhrkennzeichen</option>
+                <option>Online‑Zulassung (i‑Kfz)</option>
+              </select></label>
+              <label>Wunschkennzeichen (optional)<input name="wunschkennzeichen" placeholder="z. B. DO-AB 123" /></label>
+              <label>Termindringlichkeit<select name="dringlichkeit">
+                <option>Flexibel</option>
+                <option>Schnellstmöglich</option>
+                <option>Fixtermin (im Bemerkungsfeld angeben)</option>
+              </select></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Halterdaten</legend>
+            <div class="grid cols-3">
+              <label>Vorname<input name="vorname" required></label>
+              <label>Nachname/Firma<input name="nachname" required></label>
+              <label>Geburtsdatum (optional)<input name="geburtsdatum" placeholder="TT.MM.JJJJ"></label>
+            </div>
+            <div class="grid cols-3">
+              <label>Straße & Nr.<input name="strasse" required></label>
+              <label>PLZ<input name="plz" required></label>
+              <label>Ort<input name="ort" required></label>
+            </div>
+            <div class="grid cols-3">
+              <label>E-Mail<input type="email" name="email" required></label>
+              <label>Telefon<input name="telefon" required></label>
+              <label>Abweichende Halteradresse?<select name="abweichende_adresse"><option>Nein</option><option>Ja (im Bemerkungsfeld)</option></select></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Fahrzeugdaten</legend>
+            <div class="grid cols-3">
+              <label>Hersteller<input name="hersteller" required></label>
+              <label>Modell/Typ<input name="modell" required></label>
+              <label>FIN (letzte 6 Stellen)<input name="fin_6" maxlength="6" placeholder="optional"></label>
+            </div>
+            <div class="grid cols-3">
+              <label>Erstzulassung (optional)<input name="ez" placeholder="MM.JJJJ"></label>
+              <label>Aktuelles Kennzeichen (falls vorhanden)<input name="kennzeichen"></label>
+              <label>HU gültig bis<input name="hu_bis" placeholder="MM.JJJJ"></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Online‑Zulassung – Sicherheitscodes (optional)</legend>
+            <p class="hint">Für i‑Kfz benötigen einige Vorgänge Sicherheitscodes: <em>Kennzeichen (vorn/hinten)</em> sowie Codes aus <em>Zulassungsbescheinigung Teil I (ZB I)</em> und <em>Teil II (ZB II)</em>. Wenn vorhanden, hier eintragen – sonst lassen Sie die Felder frei.</p>
+            <div class="grid cols-2">
+              <label>Code Kennzeichen **vorn** (Nummernschild)<input name="code_kennzeichen_vorn" placeholder="z. B. 12‑AB‑34"></label>
+              <label>Code Kennzeichen **hinten** (Nummernschild)<input name="code_kennzeichen_hinten" placeholder="z. B. 56‑CD‑78"></label>
+            </div>
+            <div class="grid cols-2">
+              <label>Code ZB I (Zulassungsbescheinigung Teil 1)<input name="code_zb1" placeholder="z. B. ABC‑123‑DEF"></label>
+              <label>Code ZB II (Zulassungsbescheinigung Teil 2)<input name="code_zb2" placeholder="z. B. GHI‑456‑JKL"></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Versicherung & Zahlung</legend>
+            <div class="grid cols-3">
+              <label>eVB-Nummer<input name="evb" required placeholder="7-stellige eVB"></label>
+              <label>IBAN für Kfz-Steuer (optional)<input name="iban" placeholder="für SEPA-Mandat; alternativ vor Ort"></label>
+              <label>Zahlart<select name="zahlart"><option>Bar vor Ort</option><option>Karte vor Ort</option><option>Überweisung</option></select></label>
+            </div>
+            <p class="hint">Aus Sicherheitsgründen erfassen wir keine Ausweisnummern oder Dokument-Uploads online. Diese werden im nächsten Schritt geprüft.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Bemerkungen</legend>
+            <label><textarea name="bemerkungen" rows="5" placeholder="Besondere Hinweise, Fixtermin, abweichende Halteradresse etc."></textarea></label>
+          </fieldset>
+
+          <label style="display:flex;gap:10px;align-items:flex-start">
+            <input type="checkbox" required name="einwilligung">
+            <span class="legal">Ich willige ein, dass meine Angaben zur Bearbeitung meines Zulassungsauftrags verarbeitet und per E‑Mail an KFZ‑Gutachten Europa übermittelt werden. Weitere Informationen in der Datenschutzerklärung.</span>
+          </label>
+
+          <button class="btn" type="submit">Anfrage absenden</button>
+          <p class="legal">DSGVO: Online erheben wir nur die erforderlichen Grunddaten; Originale prüfen wir offline gesichert.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <img src="logo.png" alt="KFZ-Gutachten Europa" style="height:28px">
+      <div>Kontakt: <a href="mailto:sahin@kfzgutachteneuropa.de">sahin@kfzgutachteneuropa.de</a> • Tel: <a href="tel:+491734736690">+49 173 4736690</a></div>
+      <div class="legal" style="width:100%">© <span id="y"></span> KFZ-Gutachten Europa • Impressum & Datenschutz bitte ergänzen.</div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
